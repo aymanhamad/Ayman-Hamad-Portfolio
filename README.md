@@ -11,7 +11,7 @@ I focus on high-value content, including:
 
 I combine subject-matter understanding in energy systems, sustainability, and software with strong translation/localization discipline to deliver content that is not only accurate—but useful, usable, and aligned with business goals.
 
-Samples of my work are above.
+Samples of my work are found in the list above.
 
 Let's Work Together. Contact me at ayman.hamad@gmail.com.
 
