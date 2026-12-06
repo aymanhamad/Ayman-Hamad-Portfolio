@@ -13,7 +13,7 @@ I combine subject-matter understanding in energy systems, sustainability, and so
 
 Samples of my work are above.
 
-Let's Work Together. Contact me at ayman.hamad@gmail.com
+Let's Work Together. Contact me at ayman.hamad@gmail.com.
 
 https://www.linkedin.com/in/aymanhamad/
 
