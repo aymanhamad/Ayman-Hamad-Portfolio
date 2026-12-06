@@ -13,9 +13,7 @@ I combine subject-matter understanding in energy systems, sustainability, and so
 
 Samples of my work are above.
 
-Let's Work Together. I offer a free 300-word test translation for new clients—no obligation.
-
-Contact me at ayman.hamad@gmail.com and I'll send it within 24 hours.
+Let's Work Together. Contact me at ayman.hamad@gmail.com
 
 https://www.linkedin.com/in/aymanhamad/
 
